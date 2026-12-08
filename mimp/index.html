@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MimP — 공유한 상품의 최저가 알림</title>
+<meta name="description" content="MimP는 쇼핑 앱에서 공유한 상품의 가격을 여러 쇼핑몰과 비교하고, 목표 가격에 도달하면 알려 주는 Android 앱입니다.">
+<link rel="icon" href="icon.png">
+<style>
+  :root {
+    --blue: #3d5af1;
+    --blue-soft: #eef1ff;
+    --ink: #1b1f2e;
+    --muted: #5d6478;
+    --line: #e3e6ef;
+    --bg: #ffffff;
+    --card: #f7f8fc;
+    --dot: #f5c518;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --blue: #7d93ff;
+      --blue-soft: #1e2440;
+      --ink: #eef0f7;
+      --muted: #a3a9bd;
+      --line: #2c3142;
+      --bg: #12141c;
+      --card: #1a1d28;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif;
+    line-height: 1.65;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+  header { display: flex; align-items: center; gap: 16px; }
+  header img { width: 64px; height: 64px; border-radius: 16px; }
+  h1 { font-size: 28px; margin: 0; letter-spacing: -0.02em; }
+  .tagline { margin: 2px 0 0; color: var(--muted); }
+  .status {
+    display: inline-block; margin-top: 28px; padding: 4px 12px; border-radius: 999px;
+    background: var(--blue-soft); color: var(--blue); font-size: 14px; font-weight: 600;
+  }
+  h2 { font-size: 20px; margin: 44px 0 12px; letter-spacing: -0.01em; }
+  p { margin: 0 0 12px; }
+  ol.steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  ol.steps li {
+    display: flex; gap: 14px; align-items: flex-start;
+    padding: 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--card);
+  }
+  .num {
+    flex: none; width: 28px; height: 28px; border-radius: 50%;
+    background: var(--blue); color: #fff; font-weight: 700; font-size: 14px;
+    display: grid; place-items: center;
+  }
+  ol.steps strong { display: block; }
+  ol.steps span.desc { color: var(--muted); font-size: 15px; }
+  .note {
+    border-left: 4px solid var(--dot); background: var(--card);
+    padding: 14px 16px; border-radius: 0 12px 12px 0; color: var(--muted); font-size: 15px;
+  }
+  a { color: var(--blue); }
+  hr { border: none; border-top: 1px solid var(--line); margin: 48px 0 0; }
+  .en p, .en li { color: var(--muted); }
+  .en ul { padding-left: 20px; margin: 0 0 12px; }
+  footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="MimP 앱 아이콘">
+    <div>
+      <h1>MimP 밈프</h1>
+      <p class="tagline">공유한 상품, 더 싼 곳을 찾아 알려 드려요</p>
+    </div>
+  </header>
+
+  <span class="status">Android 앱 · 출시 준비 중</span>
+
+  <h2>밈프는 이런 서비스예요</h2>
+  <p>쇼핑 앱에서 마음에 드는 상품을 보다가 <strong>밈프로 공유</strong>하면, 같은 상품을 여러 쇼핑몰에서 찾아 가격을 비교해 드려요. 원하는 가격을 정해 두면 그 가격에 도달했을 때 알림으로 알려 드려요.</p>
+
+  <ol class="steps">
+    <li><span class="num">1</span><div><strong>상품 공유</strong><span class="desc">쇼핑 앱의 공유 버튼으로 상품을 밈프에 보내요.</span></div></li>
+    <li><span class="num">2</span><div><strong>가격 비교</strong><span class="desc">같은 상품을 다른 쇼핑몰에서 찾아 판매가와 배송비를 함께 보여 줘요. 해외 직구 상품은 국내 가격과 구분해 따로 보여 줘요.</span></div></li>
+    <li><span class="num">3</span><div><strong>관심 상품과 목표가 알림</strong><span class="desc">관심 상품의 가격을 매일 다시 확인하고, 목표 가격에 도달하면 푸시 알림을 보내요.</span></div></li>
+  </ol>
+
+  <h2>제휴 링크 안내</h2>
+  <p class="note">밈프는 쇼핑몰 제휴(어필리에이트) 프로그램에 참여하고 있어요. 밈프의 상품 링크를 통해 구매하면 밈프가 쇼핑몰로부터 수수료를 받아요. 이용자가 내는 가격은 달라지지 않아요.</p>
+
+  <h2>문의</h2>
+  <p>제휴·서비스 문의: <a href="mailto:hoi1idda@gmail.com">hoi1idda@gmail.com</a></p>
+
+  <hr>
+
+  <section class="en" lang="en">
+    <h2>About MimP (English)</h2>
+    <p>MimP is an Android app, currently preparing for launch, that helps shoppers in Korea find the best price for products they already like.</p>
+    <ul>
+      <li>Users share a product from a shopping app to MimP.</li>
+      <li>MimP finds the same product at other stores and compares price and shipping. Overseas direct-purchase offers are shown separately from domestic offers.</li>
+      <li>Users can save products, set a target price, and receive a push notification when the price reaches it.</li>
+    </ul>
+    <p>MimP participates in affiliate programs and may earn a commission when users purchase through its links, at no extra cost to them.</p>
+    <p>Contact: <a href="mailto:hoi1idda@gmail.com">hoi1idda@gmail.com</a></p>
+  </section>
+
+  <footer>© 2026 MimP</footer>
+</main>
+</body>
+</html>
